@@ -6,7 +6,7 @@ springDependencyManagement = "1.1.7"
 gradleChangelogPlugin = "2.5.0"
 
 lombok = "1.18.48"
-mapstruct = "1.6.3"
+mapstruct = "1.7.0"
 
 [libraries]
 spring-boot-plugin = { group = "org.springframework.boot", name = "spring-boot-gradle-plugin", version.ref = "springBoot" }
